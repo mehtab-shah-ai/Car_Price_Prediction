@@ -1,0 +1,20 @@
+# Virtual Environment
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Model file - 75MB hai
+*.joblib
+*.pkl
